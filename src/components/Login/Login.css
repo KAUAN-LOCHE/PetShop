@@ -1,0 +1,95 @@
+.login-area {
+    background-color: #EEB808;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 500px;
+    margin: 10rem auto;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 3rem 5rem;
+}
+
+
+
+.login-icon {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    justify-self: center;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-color: #fffdfd;
+    gap: 1.5rem;
+    padding: 3rem;
+    border-radius: 15px;
+
+    width: 80%;
+    height: 100%;
+    justify-self: center;
+}
+
+.login-input {
+    width: 100%;
+    padding: 1rem;
+    font-family: 'Rubik', sans-serif;
+    border: 1px solid #ccc;
+    font-weight: bold;
+
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.22);
+}
+
+.login-input:focus {
+    border-color: #EEB808;
+    box-shadow: 0 2px 5px rgba(238, 184, 8, 0.4);
+    outline: none;
+}
+
+.login-button {
+    padding: 0.7rem 1rem;
+    font-family: 'Rubik Mono One', sans-serif;;
+    font-weight: bold;
+    font-size: 25px;
+    background-color: #EEB808;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+    border:none;
+    width: 30%;
+    align-self: center;
+}
+
+
+.aux-links{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-evenly;
+    padding: 0.5rem;
+}
+
+.aux-link {
+    font-family: 'Rubik Mono One', sans-serif;;
+    font-weight: bold;
+    color: #EEB808;
+    text-decoration: underline;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+button:hover {
+    background-color: white;
+    color: rgb(238, 184, 8);
+    box-shadow: 0 2px 5px rgba(238, 184, 8, 0.4);
+    border: 2px solid #EEB808;
+
+}
