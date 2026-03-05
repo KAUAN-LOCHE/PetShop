@@ -1,0 +1,126 @@
+.page {
+    overflow-y: auto;
+    padding-bottom: 10vh;
+}
+
+.product-list{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    margin: 20px 20px;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.banner{
+    background-color: #EEB808;
+    height: 60vh;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.gato-banner{
+    height: 80%;
+    position: absolute;
+    bottom: 0;
+}
+.cachorro-banner{
+    height: 80%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.banner-text{
+    font-family: 'Rubik Mono One', sans-serif;
+    color: #ffffff;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.desconto{
+    font-size: 2rem;
+    height:20%;
+    margin:0;
+    
+}
+
+.valor{
+    font-size: 10rem;
+    height: 20%;
+    align-self: center;
+    margin:0;
+}
+
+.contact-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 20px 20px;
+    height: 40vh;
+}
+
+.contact-form{
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #EEB808;
+    border-radius: 20px;
+    width: 40%;
+    height: 100%;
+}
+
+.map-container{
+    width: 40%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.contact-input{
+    padding: 7px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    font-family: 'Rubik Mono One', sans-serif;
+    font-size: 1rem;
+    background-color: #F4F4F4;
+    color: #4d4a4a;
+}
+
+.nome-telefone{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+}
+
+.mensagem{
+    height: 40%;
+    text-align: top;
+}
+
+.contact-button{
+    background-color: #ffffff;
+    color: #EEB808;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: 'Rubik Mono One', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 70%;
+}
+
+.contact-button:hover{
+   font-size: 1.1rem;
+   transition: font-size 0.3s ease;
+}

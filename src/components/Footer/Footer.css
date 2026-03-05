@@ -1,0 +1,54 @@
+
+.footer {
+    background-color: #EEB808;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding-right: 20px ;
+}
+
+.footer-logo {
+    height: 90%;
+}
+
+.footer-info {
+    padding: 0 10px;
+    display: grid;
+    align-items: center;
+}
+
+.instagram-info,.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.instagram-info:hover, .contact-info:hover {
+    color: #ffffff;
+}
+
+.instagram-info:hover .instagram-icon,
+.instagram-info:hover .instagram-handle,
+.contact-info:hover .phone-icon,
+.contact-info:hover .phone-number {
+    color: #ffffff;
+}
+
+
+.phone-number, .instagram-handle {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    align-self: top;
+} 
+
+.phone-icon, .instagram-icon {
+    font-size: 1.5rem;
+    color: #333;
+    align-self: center;
+}
+

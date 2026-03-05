@@ -4,13 +4,12 @@
     margin: 0;
     display: flex;
     justify-content: space-between;
-    /*adicionar borda inferior*/
     border-bottom: 2px solid #E2E2E2;
     margin-right: 20px;
 }
 
 .logo-navbar{
-    width: 15%;
+    height: 90%;
 }
 
 .input-search-container {
@@ -50,8 +49,8 @@
     font-size: 1rem;
     font-weight: bold;
     color: #575757;
-    /*Mandar a escrita para a esquerda do input*/
     text-align: left;
+    margin-left: 5px;
 }
 
 .search-input:focus {

@@ -4,6 +4,8 @@ import './index.css';
 import reportWebVitals from './reportWebVitals';
 import {Login} from './components/Login/Login';
 import {  NavBar } from './components/NavBar/NavBar';
+import Footer from './components/Footer/Footer';
+import { Page } from './components/Page/Page';
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
@@ -11,6 +13,8 @@ const root = ReactDOM.createRoot(
 root.render(
   <React.StrictMode>
     <NavBar />
+    <Page />
+    <Footer />
     {/* <Login /> */}
   </React.StrictMode>
 );
